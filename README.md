@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there, I'm Sadia Faisal 👋
 
-<!--
-**sadiafaisal2006/sadiafaisal2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring Developer | Tech Enthusiast
 
-Here are some ideas to get you started:
+- 🌱 Currently learning: **Git, GitHub & Software Development**
+- 💻 Skills: **Java and Python (Beginner)**
+- 🎓 Workshop: **Git & GitHub Essentials Workshop by Tech IT Community**
+- 💬 Ask me about: **Version Control, VS Code & Collaborative Workflows**
+- 📫 Reach me at: [My GitHub Profile](https://github.com/sadiafaisal2006)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+*Empowering through skills — Tech IT Community 💙💚*
